@@ -97,5 +97,5 @@ py -m pytest Du_an/kiem_thu.py Du_an/kiem_thu_giao_dien.py -q
 
 ## Tác giả
 
-**Huỳnh Tấn Khoa**  
+**Huỳnh Tân Khoa**  
 Đồ án chuyên ngành — Đề tài PhotoLite
